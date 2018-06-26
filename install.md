@@ -53,7 +53,7 @@
 * `$ node app.js -p [port] -a [address] -c [config-path]`
 
 # Tests
-Before running any tests, please ensure Ebookcoin is configured to run on a local testnet (this is the default), and not the mainnet.
+Before running any tests, please ensure Busplanet is configured to run on a local testnet (this is the default), and not the mainnet.
 
 #### Install mocha (globally):
 * `$ npm install mocha -g`
